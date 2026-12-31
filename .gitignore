@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.*
+!.env.example
+.python-version
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.streamlit/
+.tox/
+.nox/
+
+# Local data and indexes (keep the tiny sample fixtures)
+data/raw/**
+!data/raw/.gitkeep
+data/raw/pdfs/
+data/processed/**
+!data/processed/.gitkeep
+data/index/**
+!data/index/.gitkeep
+data/eval/synthetic_qa.jsonl
+data/eval/qa.jsonl
+data/eval/hand_verified.jsonl
+data/eval/generated/
+data/sample/processed/
+data/sample/index/
+results/**
+!results/.gitkeep
+
+# Downloaded PDFs outside the committed sample fixtures
+*.pdf
+!data/sample/pdfs/*.pdf
+
+# Vector indexes and serialized retrievers
+*.npy
+*.pkl
+*.faiss
+*.index
+
+# Models / caches
+.cache/
+.huggingface/
+huggingface/
+models/
+wandb/
+*.bin
+*.pt
+*.safetensors
+*.onnx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
